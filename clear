@@ -1,0 +1,10 @@
+[1mdiff --git a/branchlisting/index.html b/branchlisting/index.html[m
+[1mindex 6ea1694..de173cf 100644[m
+[1m--- a/branchlisting/index.html[m
+[1m+++ b/branchlisting/index.html[m
+[36m@@ -1 +1,2 @@[m
+[31m-<p>This is first</p>[m
+\ No newline at end of file[m
+[32m+[m[32m<p>This is first</p>[m
+[32m+[m[32m<p>Adding more feature in featur1</p>[m
+\ No newline at end of file[m
